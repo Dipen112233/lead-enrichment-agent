@@ -1,0 +1,93 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "pages_visited": [
+      "https://postman.com",
+      "https://postman.com/pricing",
+      "https://postman.com/company/press-media",
+      "https://postman.com/company/about-postman",
+      "https://www.postman.com/company/contact-sales"
+    ],
+    "intelligence": {
+      "company_overview": "Postman provides a collaborative API platform that streamlines the entire API lifecycle—from design and testing to monitoring and security—enabling developers and teams to build, share, and manage APIs faster. It also offers AI‑powered agents and tools such as the Context Graph and Passport to enhance automation and secure access.",
+      "target_audience": "The platform is built for software developers, engineering teams, enterprises, and AI agents that need to design, test, monitor, and secure APIs at scale.",
+      "contact_points": [
+        "help@postman.com",
+        "info-jp@postman.com",
+        "info@postman.com"
+      ],
+      "key_leadership": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "CEO/Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/abhinavasthana"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "CTO/Co-Founder",
+          "linkedin_url": "https://www.linkedin.com/in/ankit-sobti"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Co-Founder",
+          "linkedin_url": "https://in.linkedin.com/in/abhijitkane"
+        }
+      ],
+      "data_confidence_score": 0.9
+    },
+    "error": null
+  },
+  {
+    "domain": "supabase.com",
+    "status": "success",
+    "pages_visited": [
+      "https://supabase.com",
+      "https://supabase.com/pricing",
+      "https://supabase.com/contact/sales",
+      "https://supabase.com/solutions/innovation-teams",
+      "https://supabase.com/company"
+    ],
+    "intelligence": {
+      "company_overview": "Supabase provides an open‑source Postgres‑based development platform that delivers databases, authentication, storage, realtime, edge functions and vector search as integrated services. It enables developers and teams to build, scale and launch applications quickly without managing infrastructure.",
+      "target_audience": "Developers, product teams and enterprises building web, mobile and AI‑powered applications who need a scalable, secure backend with familiar Postgres and ready‑to‑use APIs.",
+      "contact_points": [],
+      "key_leadership": [
+        {
+          "name": "Jakob Steinn",
+          "role": "Co‑founder & Tech Lead",
+          "linkedin_url": null
+        },
+        {
+          "name": "Seth",
+          "role": "Chief Innovation Officer",
+          "linkedin_url": null
+        }
+      ],
+      "data_confidence_score": 0.7
+    },
+    "error": null
+  },
+  {
+    "domain": "vapi.ai",
+    "status": "success",
+    "pages_visited": [
+      "https://vapi.ai",
+      "https://vapi.ai/pricing"
+    ],
+    "intelligence": {
+      "company_overview": "Vapi provides a platform for building, deploying, and continuously improving advanced voice AI agents that can handle tasks such as lead qualification, customer support, and appointment scheduling. The service offers enterprise‑grade features like real‑time monitoring, scalability, compliance, and integrated telephony.",
+      "target_audience": "Developers, product teams, and enterprises that need customizable voice AI agents for customer interaction, lead generation, and operational automation.",
+      "contact_points": [],
+      "key_leadership": [
+        {
+          "name": "Jason Mitura",
+          "role": "VP of Software Development",
+          "linkedin_url": null
+        }
+      ],
+      "data_confidence_score": 0.7
+    },
+    "error": null
+  }
+]
